@@ -1,0 +1,16 @@
+# virtual environment
+venv/
+
+# chromadb local database
+resume_db/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# your actual resume (keep private!)
+resume.pdf
+
+# environment variables
+.env
